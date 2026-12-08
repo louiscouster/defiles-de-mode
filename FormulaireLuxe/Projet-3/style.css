@@ -1,3 +1,8 @@
+
+/* =====================================
+   REGLAGES GENERAUX
+===================================== */
+
 * {
   margin: 0;
   padding: 0;
@@ -13,6 +18,10 @@ body {
   display: flex;
   flex-direction: column;
 }
+
+/* =====================================
+   MENU
+===================================== */
 
 .menu {
   align-self: center;
@@ -45,6 +54,10 @@ body {
   color: #ffffff;
 }
 
+/* =====================================
+   CONTENEUR PRINCIPAL
+===================================== */
+
 .conteneur {
   flex: 1;
   width: 100%;
@@ -62,6 +75,10 @@ body {
   padding: 2rem;
   border: 1px solid #111111;
 }
+
+/* =====================================
+   ENTETE
+===================================== */
 
 .entete {
   text-align: center;
@@ -81,6 +98,10 @@ body {
   font-style: italic;
   color: #555555;
 }
+
+/* =====================================
+   VISIONNEUSE
+===================================== */
 
 .visionneuse {
   display: flex;
@@ -120,6 +141,10 @@ body {
   background-color: #6b6b6b;
 }
 
+/* =====================================
+   LEGENDE
+===================================== */
+
 .legende-look {
   margin-top: 1rem;
   text-align: center;
@@ -127,6 +152,10 @@ body {
   font-style: italic;
   color: #555555;
 }
+
+/* =====================================
+   VIGNETTES
+===================================== */
 
 .vignettes {
   display: flex;
@@ -157,6 +186,10 @@ body {
   border-color: #111111;
 }
 
+/* =====================================
+   BOUTONS
+===================================== */
+
 .actions {
   display: flex;
   justify-content: center;
@@ -185,6 +218,23 @@ body {
   color: #111111;
 }
 
+.btn svg {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.5rem;
+  vertical-align: -0.2em;
+}
+
+#btn-favori path {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* =====================================
+   DETAILS
+===================================== */
+
 .panneau-details {
   margin-top: 1rem;
   padding: 1rem;
@@ -197,6 +247,10 @@ body {
 .hidden {
   display: none !important;
 }
+
+/* =====================================
+   FAVORIS
+===================================== */
 
 .favoris {
   margin-top: 1.5rem;
@@ -249,6 +303,10 @@ body {
   color: #6b6b6b;
 }
 
+/* =====================================
+   NOTIFICATIONS
+===================================== */
+
 .toast {
   position: fixed;
   bottom: 1.5rem;
@@ -266,6 +324,10 @@ body {
   text-transform: uppercase;
 }
 
+/* =====================================
+   BARRE DE PROGRESSION
+===================================== */
+
 #barre-lecture {
   position: fixed;
   top: 0;
@@ -277,6 +339,74 @@ body {
   transform: scaleX(0);
   transform-origin: left center;
 }
+
+/* =====================================
+   NOUVELLE SECTION LOGO GUCCI
+===================================== */
+
+.section-logo {
+  width: 100%;
+  min-height: 65vh;
+  padding: 5rem 2rem;
+  margin-top: 2rem;
+
+  background-color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+
+  overflow: hidden;
+}
+
+.titre-logo {
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.35em;
+  text-align: center;
+  text-transform: uppercase;
+
+  opacity: 0;
+}
+
+.logo-container {
+  width: 100%;
+  max-width: 700px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-gucci {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.logo-gucci path {
+  fill: transparent;
+  stroke: #111111;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.legende-logo {
+  font-size: 0.7rem;
+  letter-spacing: 0.4em;
+  color: #777777;
+  text-align: center;
+
+  opacity: 0;
+}
+
+/* =====================================
+   SECTION PARALLAXE
+===================================== */
 
 .section-parallaxe {
   position: relative;
@@ -323,17 +453,9 @@ body {
   text-transform: uppercase;
 }
 
-@media (max-width: 30rem) {
-  .menu-lien {
-    padding: 0.5rem 0.6rem;
-    letter-spacing: 0.1em;
-  }
-
-  .texte-parallaxe {
-    font-size: 0.7rem;
-    letter-spacing: 0.1em;
-  }
-}
+/* =====================================
+   ANIMATIONS ET AFFICHAGE
+===================================== */
 
 .menu-lien,
 .titre,
@@ -344,15 +466,38 @@ body {
   opacity: 0;
 }
 
-.btn svg {
-  display: inline-block;
-  width: 1rem;
-  height: 1rem;
-  margin-right: 0.5rem;
-  vertical-align: -0.2em;
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .section-logo {
+    min-height: 45vh;
+    padding: 3rem 1rem;
+  }
+
+  .logo-container {
+    max-width: 100%;
+  }
+
+  .titre-logo {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+  }
+
+  .legende-logo {
+    font-size: 0.6rem;
+  }
 }
 
-#btn-favori path {
-  transform-box: fill-box;
-  transform-origin: center;
+@media (max-width: 30rem) {
+  .menu-lien {
+    padding: 0.5rem 0.6rem;
+    letter-spacing: 0.1em;
+  }
+
+  .texte-parallaxe {
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+  }
 }
