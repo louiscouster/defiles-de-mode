@@ -1,4 +1,3 @@
-
 /* =====================================
    REGLAGES GENERAUX
 ===================================== */
@@ -411,7 +410,7 @@ body {
 .section-parallaxe {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: 100%;
   grid-template-areas: "stack";
 
@@ -422,7 +421,25 @@ body {
   opacity: 0;
 }
 
-.arriere-plan,
+.arriere-plan {
+  position: absolute;
+  top: -40px;
+  bottom: -40px;
+  left: 0;
+  right: 0;
+  z-index: 1;
+
+  will-change: transform;
+}
+
+.arriere-plan img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.75);
+}
+
 .premier-plan {
   z-index: 2;
   align-self: center;
